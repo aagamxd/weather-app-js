@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Weather</h1>
+      <div class="search-bar">
+        <input id="city-input" type="text" placeholder="Search city..." autocomplete="off" />
+        <button id="search-btn">Search</button>
+      </div>
+    </header>
+
+    <div id="error-msg" class="error hidden"></div>
+    <div id="loading" class="loading hidden">Fetching weather…</div>
+
+    <!-- Current Weather -->
+    <div id="weather-card" class="weather-card hidden">
+      <div class="weather-main">
+        <div>
+          <p class="city-name" id="city-name"></p>
+          <p class="country" id="country"></p>
+          <p class="description" id="description"></p>
+        </div>
+        <div class="temp-block">
+          <img id="weather-icon" src="" alt="weather icon" />
+          <span class="temperature" id="temperature"></span>
+        </div>
+      </div>
+      <div class="weather-details">
+        <div class="detail"><span class="detail-label">Feels like</span><span id="feels-like"></span></div>
+        <div class="detail"><span class="detail-label">Humidity</span><span id="humidity"></span></div>
+        <div class="detail"><span class="detail-label">Wind</span><span id="wind"></span></div>
+        <div class="detail"><span class="detail-label">Visibility</span><span id="visibility"></span></div>
+        <div class="detail"><span class="detail-label">Pressure</span><span id="pressure"></span></div>
+        <div class="detail"><span class="detail-label">UV Index</span><span id="uv">—</span></div>
+      </div>
+    </div>
+
+    <!-- 5-Day Forecast -->
+    <div id="forecast-section" class="forecast-section hidden">
+      <h2>5-Day Forecast</h2>
+      <div id="forecast-grid" class="forecast-grid"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
